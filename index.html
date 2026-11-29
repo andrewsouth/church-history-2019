@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="The South family's two-week Church history road trip in the family bus, 2019: Palmyra, Kirtland, Nauvoo, Carthage, the Missouri sites, and Winter Quarters.">
+<meta property="og:title" content="Church History Road Trip 2019 · The South family">
+<meta property="og:description" content="The South family's two-week Church history road trip in the family bus, 2019: Palmyra, Kirtland, Nauvoo, Carthage, the Missouri sites, and Winter Quarters.">
+<meta property="og:image" content="https://andrewsouth.github.io/church-history-2019/images/nauvootemple.jpg">
+<meta property="og:url" content="https://andrewsouth.github.io/church-history-2019/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<title>Church History Road Trip 2019 · The South family</title>
+<style>
+/* Tour page: a photo cover, the trip at a glance with the route map, the day-by-day table, the two islands, tips, and a closing banner. */
+:root{
+  --paper:#f5f6f3; --ink:#002E5D; --fg:#1F1F1F; --muted:#4A4A4A; --rule:#d9dcd6; --gold:#a5803c; --card:#ffffff;
+  --display:Georgia,"Times New Roman",serif; --body:Arial,Helvetica,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#11161d; --ink:#b9d2ee; --fg:#e6e8ea; --muted:#a6aeb8; --rule:#2a333e; --gold:#d6b06a; --card:#18202a; color-scheme:dark}}
+body{background:var(--paper);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
+a{color:inherit}
+.col{max-width:900px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:normal;text-wrap:balance;margin:0}
+.kicker{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+
+.cover{position:relative;color:#f4f3ee;background:#1b2430 url("images/nauvootemple.jpg") center 45%/cover no-repeat;min-height:min(80vh,640px);display:flex;align-items:flex-end}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,20,30,.05) 25%,rgba(14,20,30,.35) 55%,rgba(14,20,30,.85) 100%)}
+.cover .col{position:relative;width:100%;padding-block:120px 34px}
+.cover .kicker{color:#f1d9a6}
+.cover h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1;margin-top:10px;letter-spacing:-.01em;text-shadow:0 1px 18px rgba(0,0,0,.35)}
+.cover h1 span{display:block;font-style:italic;font-size:.5em;color:#efe0bd;margin-top:10px;letter-spacing:0}
+.tagline{margin:18px 0 0;font-size:.9rem;letter-spacing:.06em;color:#dfe3e7}
+.tagline b{font-weight:normal;margin:0 8px;color:#f1d9a6}
+.who{margin:8px 0 0;font-size:.85rem;color:#c9d0d8}
+.credit-on{position:absolute;right:max(12px,env(safe-area-inset-right,0px));bottom:8px;font-size:.62rem;color:rgba(255,255,255,.6)}
+
+section{padding-block:44px 6px}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.sh h2{font-size:1.75rem;color:var(--ink)}
+.sh .kicker{color:var(--gold);white-space:nowrap}
+.sh::after{content:"";flex:1;border-top:1px solid var(--rule);transform:translateY(-6px)}
+.lede{font-size:1.06rem;max-width:66ch;margin:0 0 20px}
+
+.glancewrap{display:grid;gap:14px}
+.glance{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.glance div{background:var(--card);padding:11px 14px;display:grid;gap:2px;min-width:0}
+.glance span{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.glance b{font-family:var(--display);font-weight:normal;font-size:1.08rem;color:var(--ink)}
+.glance small{font-size:.8rem;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.84rem}
+.legend a{display:flex;align-items:center;gap:8px;color:var(--fg);text-decoration:none}
+.legend a:hover{text-decoration:underline}
+.legend i{width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--rule);flex:none}
+.legend .ln{display:inline-block;width:22px;border-top:3px solid #9b3b2e;flex:none;vertical-align:middle;margin-right:4px}
+.legend .fl{border-top:3px dotted #18263a}
+.map{border-radius:4px;overflow:hidden;border:1px solid var(--rule);background:#e9e8e3}
+.map svg{display:block;width:100%;height:auto}
+@media (max-width:760px){.glance{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.map{overflow-x:auto}.map svg{width:760px;max-width:none}}
+
+.it{border-top:2px solid var(--ink)}
+.it .r{display:grid;grid-template-columns:44px minmax(0,1fr) 160px;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.it .hd{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:8px 0}
+.it .d{font-family:var(--display);font-style:italic;font-size:1.25rem;font-weight:bold}
+.it h3{font-size:1.04rem;color:var(--ink)}
+.it h3 a{text-decoration:none}.it h3 a:hover{text-decoration:underline}
+.it .ov{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
+.it p{margin:4px 0 0;font-size:.86rem;color:var(--muted)}
+.it .base{margin:0}
+.n{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--ink);color:#fff;font-family:var(--display);font-size:.66rem;margin:0 4px 0 8px;vertical-align:1px}
+.it p .n:first-child{margin-left:0}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .n{background:#2c4a6e}}
+@media (max-width:600px){.it .hd{display:none}.it .r{grid-template-columns:38px minmax(0,1fr)}.it .base{grid-column:2}}
+
+.islands{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.isl{background:var(--card);border-radius:4px;overflow:hidden;text-decoration:none;color:inherit;border-top:5px solid var(--c)}
+.isl img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.isl .tx{padding:12px 15px 16px}
+.isl .when{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--c);font-weight:bold}
+.isl h3{font-size:1.4rem;color:var(--ink);margin:3px 0 6px}
+.isl p{margin:0;font-size:.9rem;color:var(--muted)}
+.isl:hover h3{text-decoration:underline}
+@media (max-width:620px){.islands{grid-template-columns:1fr}}
+
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.tips div{background:var(--card);padding:12px 15px;display:grid;gap:4px;align-content:start}
+.tips b{font-family:var(--display);font-weight:normal;color:var(--ink);font-size:1.06rem}
+.tips span{font-size:.86rem;color:var(--muted)}
+@media (max-width:760px){.tips{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.tips{grid-template-columns:1fr}}
+.tipnote{font-size:.8rem;color:var(--muted);margin:8px 0 0}
+
+.closing{position:relative;margin-top:48px;color:#f4f3ee;background:#1b2430 url("images/grovepath.jpg") center 50%/cover no-repeat}
+.closing::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,20,30,.8),rgba(14,20,30,.25))}
+.closing .col{position:relative;padding-block:70px 64px}
+.closing h2{font-size:clamp(1.8rem,5vw,2.6rem);font-style:italic}
+.closing p{margin:10px 0 0;color:#dfe3e7;max-width:50ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cta a{color:#f4f3ee;text-decoration:none;border:1px solid rgba(244,243,238,.6);border-radius:99px;padding:8px 16px;font-size:.9rem}
+.cta a:hover{background:rgba(244,243,238,.15)}
+.credits{font-size:.68rem;color:var(--muted);padding-block:14px 30px;line-height:1.6}
+
+.sitenav{background:#18263a;color:#f2f1ec;font-family:Arial,Helvetica,sans-serif;font-size:.86rem;position:sticky;top:0;z-index:10}
+.sitenav .in{max-width:960px;margin:0 auto;display:flex;align-items:center;gap:4px 16px;flex-wrap:wrap;padding:9px max(16px,env(safe-area-inset-right,0px)) 9px max(16px,env(safe-area-inset-left,0px))}
+.sitenav .brand{font-family:Georgia,"Times New Roman",serif;font-size:1rem;color:#f2f1ec;text-decoration:none;margin-right:auto}
+.sitenav a.pg{color:#b9c0c8;text-decoration:none;padding:3px 0;border-bottom:2px solid transparent;white-space:nowrap}
+.sitenav a.pg:hover{color:#f2f1ec}
+.sitenav a.pg[aria-current]{color:#f2f1ec;border-bottom-color:#d6b06a}
+@media (max-width:640px){.sitenav .in{gap:2px 12px}.sitenav .brand{flex-basis:100%}}
+body{margin:0}
+@media print{.sitenav{display:none}}
+</style>
+</head>
+<body>
+<nav class="sitenav" aria-label="Site"><div class="in"><a class="brand" href="index.html">Church History 2019</a><a class="pg" href="index.html" aria-current=page>Tour</a><a class="pg" href="east.html">Palmyra to Kirtland</a><a class="pg" href="west.html">Nauvoo to Winter Quarters</a><a class="pg" href="journal.html">Journal</a></div></nav>
+
+<header class="cover"><div class="col">
+  <p class="kicker">The South family · Church history road trip · May and June 2019</p>
+  <h1>From Palmyra to Winter Quarters<span>Two weeks of Church history in the family bus</span></h1>
+  <p class="tagline">Palmyra<b>·</b>Kirtland<b>·</b>Nauvoo<b>·</b>Carthage<b>·</b>Liberty<b>·</b>Independence<b>·</b>Winter Quarters</p>
+  <p class="who">Andrew, Courtenay, Eric, Hailey, Macey, Christian, Kate, Claire, Lily, and Rachel, one more teenager, and Grandma from Palmyra to Kansas City</p>
+</div><span class="credit-on">The Nauvoo Temple, and the bus</span></header>
+
+<section id="route"><div class="col">
+  <div class="sh"><span class="kicker">The route</span><h2>At a glance</h2></div>
+  <p class="lede">After two years of hunting for a bus and turning it into an RV, we took it on its first big trip: a loop through the places of the Restoration. We drove straight through from Idaho to Palmyra, New York, then worked our way back west through Kirtland, Nauvoo, Carthage, the Missouri sites, and Winter Quarters, following the Saints' own path from the Sacred Grove toward the Salt Lake Valley. We'd spent months getting ready: reading <i>Saints</i>, studying the Doctrine and Covenants, and watching the Church history videos.</p>
+  <div class="glancewrap">
+    <div class="glance">
+      <div><span>When</span><b>May 26 to June 6, 2019</b><small>Twelve days, home with two to spare</small></div>
+      <div><span>Travelers</span><b>Twelve</b><small>Parents, all eight kids, one more teen, and Grandma</small></div>
+      <div><span>Getting around</span><b>Our own bus</b><small>A converted transit bus, on its first big trip</small></div>
+      <div><span>Driving</span><b>About 4,600 miles</b><small>31 hours to Palmyra, straight through</small></div>
+      <div><span>Sites</span><b>26 stops</b><small>Numbered on the maps on each page</small></div>
+    </div>
+    <div class="map" role="img" aria-label="Relief map of the northern United States showing the bus route from eastern Idaho to Palmyra, New York, then Niagara Falls, Kirtland, Nauvoo, Kansas City, Winter Quarters in Omaha, and home">
+    <svg viewBox="0 0 1400 379" xmlns="http://www.w3.org/2000/svg" font-family="Arial,Helvetica,sans-serif">
+<image href="map/overview-basemap.jpg" x="0" y="0" width="1400" height="379"/>
+<path d="M126.2,140.0 L132.4,135.0 L137.9,135.0 L140.9,136.1 L145.6,141.5 L148.2,141.7 L154.5,147.6 L155.4,150.5 L158.5,154.0 L165.9,152.2 L165.6,149.0 L167.7,147.5 L171.3,149.3 L173.7,148.9 L179.2,154.5 L184.8,155.8 L187.9,161.7 L188.5,166.2 L195.5,167.3 L196.2,169.6 L200.0,172.7 L207.8,193.7 L207.4,196.5 L209.6,206.9 L211.5,209.2 L211.9,215.1 L215.3,218.1 L215.4,221.5 L216.6,222.1 L225.9,217.8 L232.6,219.7 L245.4,220.5 L274.0,213.7 L295.9,216.2 L301.8,215.2 L315.2,223.8 L319.3,228.3 L325.4,231.8 L329.7,232.4 L330.6,234.4 L335.5,236.1 L337.7,240.9 L343.5,243.1 L358.4,241.9 L361.3,240.5 L377.9,240.8 L382.0,239.1 L394.2,237.8 L408.1,238.9 L413.6,242.4 L427.2,242.4 L431.9,244.8 L440.4,246.0 L455.6,242.1 L462.3,242.8 L478.9,241.5 L489.4,243.6 L499.3,247.7 L519.8,259.5 L538.1,261.1 L551.3,258.7 L559.9,254.6 L612.1,254.9 L615.2,251.5 L620.8,251.0 L626.4,246.9 L627.5,243.7 L631.0,241.4 L633.6,237.7 L641.8,237.3 L649.8,226.1 L692.9,226.2 L707.2,222.2 L707.4,219.6 L725.2,217.5 L733.7,218.3 L776.3,217.7 L800.6,220.3 L805.7,221.7 L805.9,225.8 L808.9,228.3 L814.9,227.6 L833.2,230.8 L849.0,230.2 L853.6,231.7 L876.8,231.1 L881.0,227.7 L886.4,225.6 L900.4,222.5 L923.2,223.0 L939.9,215.1 L947.7,216.8 L982.4,215.1 L987.1,216.0 L992.3,220.5 L1007.3,222.3 L1029.6,222.1 L1051.9,231.8 L1062.2,233.5 L1070.0,233.0 L1078.5,230.0 L1080.2,227.5 L1091.6,227.1 L1092.2,225.2 L1097.8,221.6 L1099.4,222.1 L1112.2,214.9 L1117.6,214.3 L1129.3,207.1 L1133.2,207.0 L1143.3,202.4 L1154.0,193.1 L1165.7,185.1 L1172.9,182.0 L1183.0,171.8 L1184.9,163.6 L1189.7,163.7 L1196.5,161.1 L1220.7,159.4 L1233.7,162.5 L1233.5,158.7" fill="none" stroke="#fff" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M126.2,140.0 L132.4,135.0 L137.9,135.0 L140.9,136.1 L145.6,141.5 L148.2,141.7 L154.5,147.6 L155.4,150.5 L158.5,154.0 L165.9,152.2 L165.6,149.0 L167.7,147.5 L171.3,149.3 L173.7,148.9 L179.2,154.5 L184.8,155.8 L187.9,161.7 L188.5,166.2 L195.5,167.3 L196.2,169.6 L200.0,172.7 L207.8,193.7 L207.4,196.5 L209.6,206.9 L211.5,209.2 L211.9,215.1 L215.3,218.1 L215.4,221.5 L216.6,222.1 L225.9,217.8 L232.6,219.7 L245.4,220.5 L274.0,213.7 L295.9,216.2 L301.8,215.2 L315.2,223.8 L319.3,228.3 L325.4,231.8 L329.7,232.4 L330.6,234.4 L335.5,236.1 L337.7,240.9 L343.5,243.1 L358.4,241.9 L361.3,240.5 L377.9,240.8 L382.0,239.1 L394.2,237.8 L408.1,238.9 L413.6,242.4 L427.2,242.4 L431.9,244.8 L440.4,246.0 L455.6,242.1 L462.3,242.8 L478.9,241.5 L489.4,243.6 L499.3,247.7 L519.8,259.5 L538.1,261.1 L551.3,258.7 L559.9,254.6 L612.1,254.9 L615.2,251.5 L620.8,251.0 L626.4,246.9 L627.5,243.7 L631.0,241.4 L633.6,237.7 L641.8,237.3 L649.8,226.1 L692.9,226.2 L707.2,222.2 L707.4,219.6 L725.2,217.5 L733.7,218.3 L776.3,217.7 L800.6,220.3 L805.7,221.7 L805.9,225.8 L808.9,228.3 L814.9,227.6 L833.2,230.8 L849.0,230.2 L853.6,231.7 L876.8,231.1 L881.0,227.7 L886.4,225.6 L900.4,222.5 L923.2,223.0 L939.9,215.1 L947.7,216.8 L982.4,215.1 L987.1,216.0 L992.3,220.5 L1007.3,222.3 L1029.6,222.1 L1051.9,231.8 L1062.2,233.5 L1070.0,233.0 L1078.5,230.0 L1080.2,227.5 L1091.6,227.1 L1092.2,225.2 L1097.8,221.6 L1099.4,222.1 L1112.2,214.9 L1117.6,214.3 L1129.3,207.1 L1133.2,207.0 L1143.3,202.4 L1154.0,193.1 L1165.7,185.1 L1172.9,182.0 L1183.0,171.8 L1184.9,163.6 L1189.7,163.7 L1196.5,161.1 L1220.7,159.4 L1233.7,162.5 L1233.5,158.7" fill="none" stroke="#9b3b2e" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1233.5,158.7 L1227.2,158.5 L1226.9,161.1 L1220.9,159.4 L1196.6,161.1 L1187.7,163.8 L1184.8,163.6 L1183.0,161.3 L1179.9,162.0 L1178.2,160.8 L1177.6,158.2 L1175.1,157.7 L1177.5,158.2 L1178.2,160.9 L1180.1,162.3 L1182.3,172.6 L1172.6,182.3 L1165.6,185.1 L1141.2,203.5 L1133.2,207.0 L1129.3,207.1 L1117.6,214.3 L1112.2,214.9 L1102.2,220.5" fill="none" stroke="#fff" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M1233.5,158.7 L1227.2,158.5 L1226.9,161.1 L1220.9,159.4 L1196.6,161.1 L1187.7,163.8 L1184.8,163.6 L1183.0,161.3 L1179.9,162.0 L1178.2,160.8 L1177.6,158.2 L1175.1,157.7 L1177.5,158.2 L1178.2,160.9 L1180.1,162.3 L1182.3,172.6 L1172.6,182.3 L1165.6,185.1 L1141.2,203.5 L1133.2,207.0 L1129.3,207.1 L1117.6,214.3 L1112.2,214.9 L1102.2,220.5" fill="none" stroke="#9b3b2e" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1102.2,220.5 L1105.9,222.6 L1105.9,225.9 L1107.5,227.2 L1106.6,234.0 L1108.4,234.7 L1106.6,234.6 L1106.0,236.8 L1095.0,236.5 L1085.6,232.1 L1077.9,230.6 L1065.1,233.4 L1054.1,232.2 L1045.7,229.9 L1029.6,222.1 L1007.3,222.3 L992.4,220.5 L987.1,216.0 L982.4,215.1 L947.8,216.8 L939.9,215.1 L923.3,223.0 L900.3,222.5 L886.4,225.6 L876.7,231.1 L852.8,231.7 L849.0,230.2 L833.4,230.8 L816.7,228.5 L816.5,247.7 L813.0,250.4 L806.4,250.3 L806.1,251.8 L803.5,253.5 L791.0,254.8 L790.4,258.1 L788.3,258.9 L786.0,262.2 L785.6,266.0 L783.2,266.0" fill="none" stroke="#fff" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M1102.2,220.5 L1105.9,222.6 L1105.9,225.9 L1107.5,227.2 L1106.6,234.0 L1108.4,234.7 L1106.6,234.6 L1106.0,236.8 L1095.0,236.5 L1085.6,232.1 L1077.9,230.6 L1065.1,233.4 L1054.1,232.2 L1045.7,229.9 L1029.6,222.1 L1007.3,222.3 L992.4,220.5 L987.1,216.0 L982.4,215.1 L947.8,216.8 L939.9,215.1 L923.3,223.0 L900.3,222.5 L886.4,225.6 L876.7,231.1 L852.8,231.7 L849.0,230.2 L833.4,230.8 L816.7,228.5 L816.5,247.7 L813.0,250.4 L806.4,250.3 L806.1,251.8 L803.5,253.5 L791.0,254.8 L790.4,258.1 L788.3,258.9 L786.0,262.2 L785.6,266.0 L783.2,266.0" fill="none" stroke="#9b3b2e" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M783.2,266.0 L784.3,272.5 L791.8,271.8 L791.5,280.0 L788.9,282.0 L785.6,287.7 L784.7,294.4 L785.8,296.2 L785.7,299.9 L771.5,303.2 L766.0,302.8 L755.5,299.3 L728.3,298.1 L700.1,300.0 L702.0,295.8 L701.5,289.7 L702.0,295.8 L700.0,300.9 L699.0,302.7 L695.8,302.6 L695.6,304.1 L692.5,302.7 L686.7,320.1 L682.3,323.3 L681.4,326.8" fill="none" stroke="#fff" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M783.2,266.0 L784.3,272.5 L791.8,271.8 L791.5,280.0 L788.9,282.0 L785.6,287.7 L784.7,294.4 L785.8,296.2 L785.7,299.9 L771.5,303.2 L766.0,302.8 L755.5,299.3 L728.3,298.1 L700.1,300.0 L702.0,295.8 L701.5,289.7 L702.0,295.8 L700.0,300.9 L699.0,302.7 L695.8,302.6 L695.6,304.1 L692.5,302.7 L686.7,320.1 L682.3,323.3 L681.4,326.8" fill="none" stroke="#9b3b2e" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M681.4,326.8 L686.4,326.5 L681.4,326.8" fill="none" stroke="#fff" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M681.4,326.8 L686.4,326.5 L681.4,326.8" fill="none" stroke="#9b3b2e" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M681.4,326.8 L681.1,322.7 L674.9,314.4 L674.4,295.0 L661.6,285.7 L660.3,282.8 L652.9,277.0 L647.5,264.7 L642.2,258.6 L642.0,238.2 L637.9,236.0 L637.5,233.0" fill="none" stroke="#fff" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M681.4,326.8 L681.1,322.7 L674.9,314.4 L674.4,295.0 L661.6,285.7 L660.3,282.8 L652.9,277.0 L647.5,264.7 L642.2,258.6 L642.0,238.2 L637.9,236.0 L637.5,233.0" fill="none" stroke="#9b3b2e" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M637.5,233.0 L634.2,233.5 L633.3,239.0 L627.6,243.7 L626.4,246.9 L620.8,250.9 L615.1,251.5 L612.2,254.9 L559.8,254.6 L551.3,258.7 L536.2,261.0 L519.7,259.4 L499.3,247.6 L489.5,243.6 L478.9,241.4 L462.3,242.8 L455.6,242.1 L440.4,246.0 L431.9,244.8 L427.2,242.4 L413.5,242.3 L408.2,239.0 L394.1,237.8 L382.0,239.0 L377.9,240.8 L361.3,240.5 L358.4,241.9 L343.6,243.1 L337.7,240.9 L335.5,236.1 L330.6,234.4 L329.6,232.4 L325.4,231.8 L319.3,228.3 L315.2,223.7 L301.8,215.2 L295.9,216.2 L273.9,213.7 L245.4,220.5 L232.6,219.7 L225.9,217.8 L216.6,222.1 L215.4,221.3 L215.3,218.1 L211.9,215.1 L211.5,209.2 L209.6,206.9 L207.4,196.5 L207.8,193.7 L200.0,172.7 L196.2,169.6 L195.5,167.3 L188.5,166.2 L187.9,161.7 L184.8,155.8 L179.2,154.5 L173.7,148.9 L171.3,149.3 L167.7,147.4 L165.6,149.0 L165.9,152.2 L158.5,154.0 L155.4,150.5 L154.5,147.6 L148.2,141.7 L145.6,141.5 L140.9,136.1 L137.9,135.0 L132.4,135.0 L126.2,140.0" fill="none" stroke="#fff" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M637.5,233.0 L634.2,233.5 L633.3,239.0 L627.6,243.7 L626.4,246.9 L620.8,250.9 L615.1,251.5 L612.2,254.9 L559.8,254.6 L551.3,258.7 L536.2,261.0 L519.7,259.4 L499.3,247.6 L489.5,243.6 L478.9,241.4 L462.3,242.8 L455.6,242.1 L440.4,246.0 L431.9,244.8 L427.2,242.4 L413.5,242.3 L408.2,239.0 L394.1,237.8 L382.0,239.0 L377.9,240.8 L361.3,240.5 L358.4,241.9 L343.6,243.1 L337.7,240.9 L335.5,236.1 L330.6,234.4 L329.6,232.4 L325.4,231.8 L319.3,228.3 L315.2,223.7 L301.8,215.2 L295.9,216.2 L273.9,213.7 L245.4,220.5 L232.6,219.7 L225.9,217.8 L216.6,222.1 L215.4,221.3 L215.3,218.1 L211.9,215.1 L211.5,209.2 L209.6,206.9 L207.4,196.5 L207.8,193.7 L200.0,172.7 L196.2,169.6 L195.5,167.3 L188.5,166.2 L187.9,161.7 L184.8,155.8 L179.2,154.5 L173.7,148.9 L171.3,149.3 L167.7,147.4 L165.6,149.0 L165.9,152.2 L158.5,154.0 L155.4,150.5 L154.5,147.6 L148.2,141.7 L145.6,141.5 L140.9,136.1 L137.9,135.0 L132.4,135.0 L126.2,140.0" fill="none" stroke="#9b3b2e" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="126.2" cy="140.0" r="11" fill="#a5803c" stroke="#fff" stroke-width="3"/>
+<text x="144.2" y="148.0" text-anchor="start" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Home</text>
+<text x="144.2" y="171.0" text-anchor="start" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Eastern Idaho</text>
+<circle cx="1233.5" cy="158.7" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="1249.5" y="168.7" text-anchor="start" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Palmyra</text>
+<text x="1249.5" y="191.7" text-anchor="start" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Days 3 to 5</text>
+<circle cx="1175.1" cy="157.8" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="1171.1" y="117.8" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Niagara Falls</text>
+<text x="1171.1" y="140.8" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Day 5</text>
+<circle cx="1102.1" cy="220.6" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="1102.1" y="256.6" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Kirtland</text>
+<text x="1102.1" y="279.6" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Day 6</text>
+<circle cx="783.2" cy="266.0" r="11" fill="#8a3f2a" stroke="#fff" stroke-width="3"/>
+<text x="801.2" y="252.0" text-anchor="start" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Nauvoo</text>
+<text x="801.2" y="275.0" text-anchor="start" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Days 7 to 9</text>
+<circle cx="681.4" cy="326.8" r="11" fill="#8a3f2a" stroke="#fff" stroke-width="3"/>
+<text x="663.4" y="352.8" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Kansas City</text>
+<text x="663.4" y="375.8" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Days 9 and 10</text>
+<circle cx="637.5" cy="233.0" r="11" fill="#8a3f2a" stroke="#fff" stroke-width="3"/>
+<text x="619.5" y="217.0" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Winter Quarters</text>
+<text x="619.5" y="240.0" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Day 11</text>
+<text x="280.0" y="91.0" text-anchor="middle" font-size="15" letter-spacing="4" fill="#3b4452" opacity=".55">WYOMING</text>
+<text x="521.8" y="221.7" text-anchor="middle" font-size="15" letter-spacing="4" fill="#3b4452" opacity=".55">NEBRASKA</text>
+<text x="719.1" y="200.4" text-anchor="middle" font-size="15" letter-spacing="4" fill="#3b4452" opacity=".55">IOWA</text>
+<text x="849.5" y="282.8" text-anchor="middle" font-size="15" letter-spacing="4" fill="#3b4452" opacity=".55">ILLINOIS</text>
+<text x="951.4" y="276.5" text-anchor="middle" font-size="15" letter-spacing="4" fill="#3b4452" opacity=".55">INDIANA</text>
+<text x="1059.5" y="276.5" text-anchor="middle" font-size="15" letter-spacing="4" fill="#3b4452" opacity=".55">OHIO</text>
+<text x="1272.7" y="196.1" text-anchor="middle" font-size="15" letter-spacing="4" fill="#3b4452" opacity=".55">NEW YORK</text>
+<text x="44.5" y="77.5" text-anchor="middle" font-size="15" letter-spacing="4" fill="#3b4452" opacity=".55">IDAHO</text>
+<text x="1107.3" y="193.9" text-anchor="middle" font-size="16" font-style="italic" letter-spacing="2" fill="#4d6a86" opacity=".85">Lake Erie</text>
+<text x="929.1" y="77.5" text-anchor="middle" font-size="16" font-style="italic" letter-spacing="2" fill="#4d6a86" opacity=".85">Lake Michigan</text>
+<g transform="translate(1344 70)" fill="#18263a"><path d="M0,-28 L11,10 L0,3 L-11,10 Z"/><text y="36" text-anchor="middle" font-size="20" font-family="Georgia,serif">N</text></g>
+<g font-size="17" fill="#2b2f35"><rect x="1212" y="305" width="152" height="50" rx="5" fill="#f7f6f2" fill-opacity=".85"/><line x1="1225.8" y1="339" x2="1350.0" y2="339" stroke="#2b2f35" stroke-width="3"/><line x1="1225.8" y1="332" x2="1225.8" y2="346" stroke="#2b2f35" stroke-width="3"/><line x1="1350.0" y1="332" x2="1350.0" y2="346" stroke="#2b2f35" stroke-width="3"/><text x="1225.8" y="327">0</text><text x="1350.0" y="327" text-anchor="end">200 miles</text></g>
+<text x="12" y="367" font-size="14" fill="#4a4f57" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Relief: Esri, USGS · Roads: © OpenStreetMap contributors</text>
+</svg>
+    </div>
+    <div class="legend">
+      <a href="east.html"><i style="background:#2e6e4a"></i>New York and Ohio · Days 4 to 6</a>
+      <a href="west.html"><i style="background:#8a3f2a"></i>Illinois, Missouri, and Nebraska · Days 7 to 11</a>
+      <span><span class="ln"></span>The bus route</span>
+    </div>
+  </div>
+</div></section>
+
+<section class="days"><div class="col">
+  <div class="sh"><span class="kicker">Itinerary</span><h2>Day by day</h2></div>
+  <div class="it">
+  <div class="r hd"><span>Day</span><span>What we did</span><span>Overnight</span></div>
+<div class="r"><span class="d" style="color:#a5803c">1–3</span><div><h3><a href="journal.html#day-1">Idaho to Palmyra, straight through</a></h3><span class="ov">May 26 to 28</span></div><p class="base">On the bus, then Palmyra</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">4</span><div><h3><a href="east.html#day-4">Hill Cumorah, the temple, and the four corners</a></h3><span class="ov">Wed May 29</span><p><span class="n">1</span>Hill Cumorah <span class="n">2</span>Palmyra Temple <span class="n">3</span>Alvin Smith's grave <span class="n">4</span>Martin Harris Farm <span class="n">5</span>Four corners churches</p></div><p class="base">Palmyra</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">5</span><div><h3><a href="east.html#day-5">The Grandin press, the Smith farm, and the Sacred Grove</a></h3><span class="ov">Thu May 30</span><p><span class="n">6</span>Grandin Building <span class="n">7</span>Smith Family Farm <span class="n">8</span>Sacred Grove <span class="n">9</span>Niagara Falls</p></div><p class="base">On the bus</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">6</span><div><h3><a href="east.html#day-6">Kirtland and the John Johnson Farm</a></h3><span class="ov">Fri May 31</span><p><span class="n">10</span>Kirtland <span class="n">11</span>John Johnson Farm</p></div><p class="base">On the bus, at a truck stop</p></div>
+<div class="r"><span class="d" style="color:#8a3f2a">7</span><div><h3><a href="west.html#day-7">Into Nauvoo: wagons, the temple, and a brass band</a></h3><span class="ov">Sat Jun 1</span><p><span class="n">1</span>Visitors' Center <span class="n">2</span>Nauvoo Temple</p></div><p class="base">Nauvoo</p></div>
+<div class="r"><span class="d" style="color:#8a3f2a">8</span><div><h3><a href="west.html#day-8">Fast Sunday in Nauvoo</a></h3><span class="ov">Sun Jun 2</span><p><span class="n">3</span>Cultural Hall <span class="n">4</span>Family Living Center <span class="n">5</span>Pendleton School <span class="n">6</span>Blacksmith Shop</p></div><p class="base">Nauvoo</p></div>
+<div class="r"><span class="d" style="color:#8a3f2a">9</span><div><h3><a href="west.html#day-9">Carthage, then across Missouri</a></h3><span class="ov">Mon Jun 3</span><p><span class="n">7</span>Pioneer Pastimes <span class="n">8</span>Smith Family Cemetery <span class="n">9</span>Carthage Jail <span class="n">10</span>Adam-ondi-Ahman <span class="n">11</span>Far West <span class="n">12</span>Liberty Jail</p></div><p class="base">Kansas City</p></div>
+<div class="r"><span class="d" style="color:#8a3f2a">10</span><div><h3><a href="west.html#day-10">Science City, burnt ends, and Independence</a></h3><span class="ov">Tue Jun 4</span><p><span class="n">13</span>Union Station <span class="n">14</span>Independence</p></div><p class="base">Kansas City</p></div>
+<div class="r"><span class="d" style="color:#8a3f2a">11</span><div><h3><a href="west.html#day-11">Winter Quarters</a></h3><span class="ov">Wed Jun 5</span><p><span class="n">15</span>Winter Quarters</p></div><p class="base">On the bus</p></div>
+<div class="r"><span class="d" style="color:#a5803c">12</span><div><h3><a href="journal.html#day-12">Home, with one more adventure</a></h3><span class="ov">Thu Jun 6</span></div><p class="base">Home</p></div>
+  </div>
+</div></section>
+
+<section><div class="col">
+  <div class="sh"><span class="kicker">Two parts</span><h2>Where we went</h2></div>
+  <div class="islands">
+    <a class="isl" href="east.html" style="--c:#2e6e4a"><img src="images/grove.jpg" alt="The family in the Sacred Grove"><div class="tx"><span class="when">Days 4 to 6</span><h3>Palmyra to Kirtland</h3><p>The Hill Cumorah, the Palmyra Temple, the Grandin press, the Smith farm, and the Sacred Grove; a quick look at Niagara Falls; then Historic Kirtland, the Kirtland Temple, and the John Johnson Farm.</p></div></a>
+    <a class="isl" href="west.html" style="--c:#8a3f2a"><img src="images/pastimes.jpg" alt="The little girls in bonnets at Pioneer Pastimes in Nauvoo"><div class="tx"><span class="when">Days 7 to 11</span><h3>Nauvoo to Winter Quarters</h3><p>Three days in Nauvoo with Fast Sunday in the middle, Carthage Jail, Adam-ondi-Ahman, Far West, Liberty Jail, Kansas City and Independence, and the Mormon Trail Center at Winter Quarters.</p></div></a>
+  </div>
+</div></section>
+
+<section><div class="col">
+  <div class="sh"><span class="kicker">If you go</span><h2>What we'd tell a friend</h2></div>
+  <div class="tips"><div><b>Study it first</b><span>We read Saints, Volume 1 (factual, but it reads like a novel), studied the Doctrine and Covenants twice a week from January, and watched the Church history videos. With young kids, the study at home filled in what the short site tours couldn't.</span></div><div><b>Bring journals</b><span>We wrote after each site, and took the journals into the Sacred Grove. They're the best souvenir we have.</span></div><div><b>Bug spray for the Sacred Grove</b><span>Early in the season most places had no mosquitoes yet. The Sacred Grove did.</span></div><div><b>Book Palmyra early</b><span>There aren't many places to stay in Palmyra, so book early. The house with the pool, right in town, was our favorite stay of the trip.</span></div><div><b>Kirtland Temple tours</b><span>The Kirtland Temple is owned by the Community of Christ, and you tour it with their guides. Reservations are recommended.</span></div><div><b>Plan for Sunday in Nauvoo</b><span>The wagon rides and Pioneer Pastimes are closed on Sunday, so do them Saturday or Monday. And there's no grocery store in Nauvoo: shop before you arrive.</span></div><div><b>Go before peak season</b><span>No crowds, a private performance on the wagon tour, and the senior missionaries had time for us everywhere.</span></div><div><b>Check temple hours</b><span>The Winter Quarters Temple keeps limited hours. We missed it, so plan ahead if you want to do temple work there.</span></div><div><b>Next time</b><span>We had two spare days and didn't use them. We'd add the Priesthood Restoration Site in Pennsylvania and the Peter Whitmer Farm in Fayette, New York (cut when the bus's A/C acted up).</span></div></div>
+  <p class="tipnote">From Courtenay's overview post on the family blog, which has the full itinerary.</p>
+</div></section>
+
+<footer class="closing"><div class="col">
+  <h2>"A road trip we will never forget"</h2>
+  <p>Twelve days, 4,600 miles, five temples, two jails, one blown tire, and a family testimony meeting in Nauvoo.</p>
+  <p class="cta"><a href="journal.html">Every blog post</a><a href="east.html">Start in Palmyra</a></p>
+</div></footer>
+<div class="col credits">Photos and stories from the family blog, <a href="https://andrewandcourtenay.blogspot.com/">andrewandcourtenay.blogspot.com</a>. Maps: relief and street basemaps by Esri (with USGS, HERE, and Garmin); roads © OpenStreetMap contributors, routed with OSRM.</div>
+</body>
+</html>

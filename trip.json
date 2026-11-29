@@ -1,0 +1,34 @@
+{
+  "slug": "church-history-2019",
+  "title": "Church History Road Trip",
+  "summary": "Two weeks in the family bus on its first big trip: Palmyra and the Sacred Grove, Niagara Falls, Kirtland, Fast Sunday in Nauvoo, Carthage Jail, the Missouri sites, and Winter Quarters, about 4,600 miles from Idaho and back.",
+  "status": "completed",
+  "type": "family",
+  "themes": [
+    "church history",
+    "road trip",
+    "temples",
+    "history"
+  ],
+  "when": "",
+  "start": "2019-05-26",
+  "end": "2019-06-06",
+  "group": "South family",
+  "stops": [
+    {"name": "Palmyra, New York", "country": "United States", "lat": 43.064, "lng": -77.233},
+    {"name": "Niagara Falls", "country": "United States", "lat": 43.086, "lng": -79.068},
+    {"name": "Kirtland, Ohio", "country": "United States", "lat": 41.628, "lng": -81.361},
+    {"name": "Nauvoo, Illinois", "country": "United States", "lat": 40.55, "lng": -91.384},
+    {"name": "Carthage Jail", "country": "United States", "lat": 40.416, "lng": -91.139},
+    {"name": "Liberty Jail", "country": "United States", "lat": 39.249, "lng": -94.421},
+    {"name": "Kansas City and Independence", "country": "United States", "lat": 39.09, "lng": -94.5},
+    {"name": "Winter Quarters (Omaha)", "country": "United States", "lat": 41.335, "lng": -95.966}
+  ],
+  "route": true,
+  "cover": "images/nauvootemple.jpg",
+  "cover_caption": "The Nauvoo Temple, and the bus (family photo)",
+  "site": "https://andrewsouth.github.io/church-history-2019/",
+  "blog": "https://andrewandcourtenay.blogspot.com/2019/05/2-week-church-history-road-trip-overview.html",
+  "visibility": "public",
+  "notes": "Built in Nov 2026 from the family blog (andrewandcourtenay.blogspot.com), same format as england-wales-2024 and new-zealand-2018. Card for the travel atlas (andrewsouth/travel): run ./travel add ../church-history-2019 from the travel repo once the site is live."
+}

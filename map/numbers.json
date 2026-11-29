@@ -1,0 +1,32 @@
+{
+ "east": {
+  "hill-cumorah": 1,
+  "palmyra-temple": 2,
+  "alvin-grave": 3,
+  "harris-farm": 4,
+  "four-corners": 5,
+  "grandin": 6,
+  "smith-farm": 7,
+  "sacred-grove": 8,
+  "niagara": 9,
+  "kirtland": 10,
+  "johnson-farm": 11
+ },
+ "west": {
+  "nauvoo-vc": 1,
+  "nauvoo-temple": 2,
+  "cultural-hall": 3,
+  "family-living": 4,
+  "pendleton": 5,
+  "webb": 6,
+  "pastimes": 7,
+  "smith-cemetery": 8,
+  "carthage": 9,
+  "adam-ondi-ahman": 10,
+  "far-west": 11,
+  "liberty-jail": 12,
+  "union-station": 13,
+  "independence": 14,
+  "winter-quarters": 15
+ }
+}
